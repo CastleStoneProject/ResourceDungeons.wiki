@@ -10,7 +10,7 @@ DungeonScriptAPIはJavaScriptからResouceDungeonsへ処理を簡単に通すた
 ## 関数一覧
 <table>
 <tr><td>関数名</td><td>第一引数</td><td>第二引数</td><td>第三引数</td><td>第四引数</td><td>第五引数</td><td>第六引数</td><td>第七引数</td></tr>
-<tr><td>handle</td><td>SetBlock</td><td>x</td><td>y</td><td>z</td><td>block_id</td><td>damage</td><td>applyphysics</td></tr>
+<tr><td>SetBlock</td><td>handle</td><td>x</td><td>y</td><td>z</td><td>block_id</td><td>damage</td><td>applyphysics</td></tr>
 </table>
 ブロックを配置する為の関数です。
 
